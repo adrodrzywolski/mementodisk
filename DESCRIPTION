@@ -1,0 +1,29 @@
+Package: mementodisk
+Type: Package
+Title: Disk-Backed Memoization with Dependency Signatures
+Version: 0.1.0
+Authors@R: 
+    person(given = "Adrian Odrzywolski", family = "Bio", role = c("aut", "cre"),
+           email = "adrian.odrzywolski@outlook.com")
+Description: Lightweight, disk-backed memoization helpers that cache evaluated
+    R expressions to a 'cachem' disk store, with reproducible keys built from:
+    the expression AST, optional function-body fingerprints, and explicit
+    dependency signatures over objects and files. Includes convenient infix
+    operators for piping results into named targets and utilities for pruning
+    old cache entries by name.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Depends: R (>= 4.1)
+Imports:
+    cachem,
+    digest
+Suggests:
+    testthat (>= 3.2.0),
+    knitr,
+    rmarkdown
+Config/testthat/edition: 3
+URL: https://github.com/adrodrzywolski/mementodisk
+BugReports: https://github.com/adrodrzywolski/mementodisk/issues

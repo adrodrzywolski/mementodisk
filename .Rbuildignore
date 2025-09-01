@@ -1,0 +1,8 @@
+^\.github$
+^README\.Rmd$
+^README_files$
+^\.Rproj\.user$
+^pkgdown$
+^_pkgdown\.yml$
+^\.DS_Store$
+^\.vscode$
